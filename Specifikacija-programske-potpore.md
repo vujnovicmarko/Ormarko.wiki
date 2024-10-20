@@ -11,18 +11,18 @@ Aktori i njihovi funkcionalni zahtjevi:
  
 1. Svi korisnici, neregistrirani, registrirani i oglašivači (inicijatori) mogu:
 > (a) Pregledati popis artikala označenih za dijeljenje u virtualnim ormarima.  
-(b) Pretraživati artikle po njihovim karakteristikama (naziv, kategorija, boja, godišnje doba, ležernost, stanje, itd.).  
+(b) Pretraživati artikle po njihovim karakteristikama.  
 (c) Pretraživati artikle prema geolokaciji korisnika.  
-(d) Klikom na artikl vidjeti detaljnije informacije o artiklu (slika, naziv, opis, lokacija u ormaru).  
+(d) Klikom na artikl vidjeti detaljnije informacije o artiklu.    
 (e) Pristupiti kontakt informacijama korisnika koji je podijelio artikl.  
 
 2. Neregistrirani korisnik (inicijator) može:  
 > (a) Registrirati se u sustav koristeći ime i prezime ili alijas, adresu e-pošte i geolokaciju.  
 (b) Pregledavati i pretraživati artikle bez potrebe za registracijom.  
 
-3. Registrirani korisnik (inicijator) može, nakon prijave u sustav:  
-> (a) Dodati novi virtualni ormar i definirati njegovu strukturu (broj lokacija, tipovi lokacija kao što su police, ladice ili šipke za odjeću).  
-(b) Dodati artikl odjeće ili obuće u virtualni ormar s karakteristikama (naziv, slika, kategorije, boje, stanje, itd.).  
+3. Registrirani korisnik (inicijator) može:  
+> (a) Dodati novi virtualni ormar i definirati njegovu strukturu.  
+(b) Dodati artikl odjeće ili obuće u virtualni ormar s karakteristikama.  
 (c) Pretraživati vlastite virtualne ormare prema karakteristikama artikala.    
 (d) Primati prijedloge odjevnih kombinacija na temelju kriterija (boje, vrsta aktivnosti, vremenski uvjeti).  
 (e) Označiti artikle za dijeljenje s drugim korisnicima, čime postaju javno vidljivi.  
@@ -30,7 +30,7 @@ Aktori i njihovi funkcionalni zahtjevi:
 
 4. Oglašivač (inicijator) može:  
 > (a) Registrirati se u sustav.  
-(b) Definirati i uređivati galeriju artikala koje nudi (naziv, slika, kategorija, cijena).  
+(b) Definirati i uređivati galeriju artikala koje nudi.  
 (c) Oglašavati se registriranim i neregistriranim korisnicima s klikabilnim logoom, koji vodi na galeriju artikala i kontakt informacije.
 
 5. Baza podataka (sudionik) može:
