@@ -9,7 +9,7 @@ Dionici:
 
 Aktori i njihovi funkcionalni zahtjevi: 
  
-1. Svi korisnici, neregistrirani, registrirani i oglašivači (inicijatori) mogu:
+1. Neregistrirani i registrirani korisnici (inicijatori) mogu:
 > (a) Pregledati popis artikala označenih za dijeljenje u virtualnim ormarima.  
 (b) Pretraživati artikle po njihovim karakteristikama.  
 (c) Pretraživati artikle prema geolokaciji korisnika.  
