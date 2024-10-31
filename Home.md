@@ -3,9 +3,9 @@
 ## Fakultet elektrotehnike i računarstva
 # Virtualni ormar
 
-**Grupa: <G03.1>**
+##### Tim: <TG03.1>
 
-**Tim:**
+##### Članovi tima Ormarko:
 > Andrija Andročec - razvoj poslužiteljske strane  
 Lana Benički - razvoj poslužiteljske strane  
 Tanja Bertalanić - voditelj tima/ispitivanje/razvoj korisničkog sučelja  
@@ -14,5 +14,4 @@ Lovro Đuranec - razvoj poslužiteljske strane
 Marko Vujnović - dokumentacija  
 Iva Zubčić - razvoj korisničkog sučelja  
 
-
-**Nastavnik: Alan Jović**
+##### Nastavnik: Alan Jović
