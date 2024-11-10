@@ -7,3 +7,4 @@
 | 0.5 | Nadopunjen dnevnik sastanaka i plan rada | Luka | 06.11.2024. |
 | 0.6 | Dodao sekvencijske dijagrame | Marko | 08.11.2024. |
 | 0.7 | Dodao opise sekvencijskih dijagrama | Marko | 09.11.2024. |
+| 0.8 | Opis arhitekture sustava | Tanja | 10.11.2024. |
