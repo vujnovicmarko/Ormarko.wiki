@@ -9,3 +9,4 @@
 | 0.7 | Dodao opise sekvencijskih dijagrama | Marko | 09.11.2024. |
 | 0.8 | Opis arhitekture sustava | Tanja | 10.11.2024. |
 | 0.9 | Dodao dijagrame razreda | Marko | 12.11.2024. |
+| 0.9 | Napisan izvještaj o radu za 1. predaju | Luka | 15.11.2024. |
