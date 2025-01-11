@@ -9,7 +9,7 @@
 > Andrija Andročec - razvoj poslužiteljske strane  
 Lana Benički - razvoj poslužiteljske strane  
 Tanja Bertalanić - voditelj tima/ispitivanje/razvoj korisničkog sučelja  
-Luka Bulić - baza podataka  
+Luka Bulić - baza podataka/ispitivanje  
 Lovro Đuranec - razvoj poslužiteljske strane  
 Marko Vujnović - dokumentacija  
 Iva Zubčić - razvoj korisničkog sučelja  
