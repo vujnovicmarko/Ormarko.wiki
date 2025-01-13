@@ -12,3 +12,4 @@
 | 0.10 | Napisan izvještaj o radu za 1. predaju | Luka | 15.11.2024. |
 | 0.11 | Uređen popis literature | Tanja | 15.11.2024. |
 | 0.12 | Izvještaj rada članova projekta | Tanja | 15.11.2024. |
+| 1.1 | Unos slučajeva ispitivanja sustava, ažuriranje dnevnika sastanaka i tjednog plana | Luka | 13.1.2025. |
