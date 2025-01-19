@@ -13,4 +13,4 @@
 | 0.11 | Uređen popis literature | Tanja | 15.11.2024. |
 | 0.12 | Izvještaj rada članova projekta | Tanja | 15.11.2024. |
 | 1.1 | Unos slučajeva ispitivanja sustava, ažuriranje dnevnika sastanaka i tjednog plana | Luka | 13.1.2025. |
-| 1.1 | Unos slučajeva ispitivanja sustava i komponenti | Luka | 19.1.2025. |
+| 1.2 | Unos slučajeva ispitivanja sustava i komponenti | Luka | 19.1.2025. |
