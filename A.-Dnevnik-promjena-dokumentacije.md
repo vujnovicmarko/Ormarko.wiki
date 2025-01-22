@@ -16,3 +16,4 @@
 | 1.2 | Unos slučajeva ispitivanja sustava i komponenti | Luka | 19.1.2025. |
 | 1.3 | Dodao dijagrame stanja, aktivnosti, komponenti i razmještaja | Marko | 20.1.2025. |
 | 1.4 | Ažuriranje dnevnika sastanaka, napisan zaključak, naveden dio korištenih tehnologija | Luka | 20.1.2025. |
+| 1.5 | Upute za puštanje u pogon i ažuriranje predloška | Tanja | 22.1.2025. |
