@@ -193,6 +193,18 @@ Kao voditelj projekta, tražila sam svakog člana tima da mi ukratko opiše kako
 
 ## Luka Bulić
 
+### Ispitivanje programskog rješenja
+
+U ovom ciklusu projekta moje je glavno zaduženje bilo ispitivanje programskog rješenja. Ovo je podrazumijevalo ispitivanje na razini komponenti i ispitivanje na razini sustava. Ispitivanje na razini komponenti napravio sam koristeći Java biblioteku JUnit, koja pruža učinkovitu izradu ponovljivih ispita za ispitivanje pojedinačnih klasa. Ispitivane klase su uključivale klase nužne za ostvarivanje funkcionalnosti sustava, a to su korisnik, oglašivač, ormar, lokacija, artikl korisnika i artikl oglašivača. Napravljeno je ukupno 8 testnih slučajeva za navedene klase koji ispituju metode zaslužne za promjenu unutarnjih vrijednosti objekata te metode za ispis objekata. Što se tiče ispitivanja na razini sustava, tu sam koristio SeleniumIDE tehnologiju koja omogućuje ispitivanje aplikacije puštene u pogon u web pregledniku. Provedeno je ukupno 15 ispitivanja koja pokrivaju većinu funkcionalnih zahtjeva projekta, te su prikazani uspješni i neuspješni ispiti koji su nam pomogli u popravku grešaka.
+
+### Baza podataka
+
+U ovom ciklusu nastavio sam biti zadužen za vođenje baze podataka, ali je u ovoj fazi projekta tu bilo minimalno posla. Glavni zadatci su mi bili eventualni ispravci nekih atributa i čišćenje baze od entiteta napravljenih za ispitivanje.
+
+### Dokumentacija
+
+Što se tiče dokumentacije, bio sam zadužen za kompletno dokumentiranje ispitivanja na razini komponenti i ispitivanja na razini sustava, koje sam prikazao u tabličnom obliku. Za testiranje komponenti jasno je navedena ispitivana klasa i metoda, ulaz, očekivani izlaz, stvarni izlaz i uspjeh testa, a za testiranje sustava navedeni su funkcionalni zahtjev, opis testa, ulaz, očekivani izlaz, stvarni izlaz i uspjeh testa. Kao i u 1. ciklusu, bio sam zadužemn za vođenje dnevnika aktivnosti grupe u vidu evidentiranja sastanaka i tjednog plana rada. Konačno, moje je zaduženje bilo napisati zaključak projekta.
+
 
 ## Andrija Andročec
 
