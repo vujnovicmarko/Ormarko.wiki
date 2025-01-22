@@ -223,7 +223,7 @@ Nastavila sam s implementacijom ostalih funkcionalnosti što uključuje: pretra�
 Osim samog izgleda korisničkog sučelja, bavila sam se povezivanjem frontenda i backenda prvenstveno sa strane frontenda. U suradnji s kolegama koji su radili na backendu sam omogućila dohvaćanje podataka s backenda na frontend za ranije navedene funkcionalnosti.
 
 ### Dokumentacija
-Opisala neke od korištenih tehnologija te napisala upute za puštanje aplikacije u pogon.
+Opisala neke od korištenih tehnologija te napisala upute za puštanje aplikacije u pogon. Dodala sam ažurirani predložak za Wiki na Github Wiki.
 
 ## Iva Zubčić
 
