@@ -8,7 +8,7 @@
 ##### Članovi tima Ormarko:
 > Andrija Andročec - razvoj poslužiteljske strane  
 Lana Benički - razvoj poslužiteljske strane  
-Tanja Bertalanić - voditelj tima/ispitivanje/razvoj korisničkog sučelja  
+Tanja Bertalanić - voditelj tima/razvoj korisničkog sučelja/dizajner  
 Luka Bulić - baza podataka/ispitivanje  
 Lovro Đuranec - razvoj poslužiteljske strane  
 Marko Vujnović - dokumentacija  
