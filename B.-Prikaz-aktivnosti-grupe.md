@@ -207,7 +207,11 @@ U ovom ciklusu nastavio sam biti zadužen za vođenje baze podataka, ali je u ov
 
 
 ## Andrija Andročec
+### Implementacija funkcionalnosti za registrirane i neregistrirane korisnike s poslužiteljske strane
+Moje glavno zaduženje u drugom ciklusu predaje bila je implementacija funkcionalnosti za registrirane i neregistrirane korisnike s poslužiteljske strane. Korištenjem prethodno ostvarenog spajanja poslužiteljskog dijela aplikacije na bazu ostvario sam API-je za pretraživanje artikala, dodavanje i brisanje ormara i lokacija, dodavanje i brisanje artikala te pretraživanje ormara.
 
+### Povezivanje frontenda i backenda
+U suradnji s kolegama s klijentske strane radio sam na povezivanju klijentske i poslužiteljske strane, iz perspektive poslužitelja. 
 
 ## Lana Benički 
 
