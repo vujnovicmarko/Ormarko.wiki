@@ -85,13 +85,13 @@
 | Opis ostalih zahtjeva | Marko Vujnović - 1h |
 | Arhitektura i dizajn sustava | Andrija Andročec - 20h, Lana Benički - 18h, Tanja Bertalanić - 22h, Iva Zubčić - 12h, Lovro Đuranec - 15h |
 | Baza podataka | Luka Bulić - 18h |
-| Dijagram razreda | Marko Vujnović - 4h |
-| Dijagram stanja | |
-| Dijagram aktivnosti | |
-| Dijagram komponenti | |
+| Dijagram razreda | Marko Vujnović - 5h |
+| Dijagram stanja | Marko Vujnović - 5h |
+| Dijagram aktivnosti | Marko Vujnović - 3h |
+| Dijagram komponenti | Marko Vujnović - 2h |
 | Korištene tehnologije i alati | Andrija Andročec - 5h, Lana Benički - 5h, Lovro Đuranec - 1h, Tanja Bertalanić - 3h|
 | Ispitivanje programskog rješenja | Luka Bulić - 2h (BP), Andrija Andročec - 3h, Lana Benički - 5h, Tanja Bertalanić - 4h, Lovro Đuranec - 5h; Luka Bulić - 16h (ispitivanje komponenti i sustava) |
-| Dijagram razmještaja | |
+| Dijagram razmještaja | Marko Vujnović - 2h |
 | Upute za puštanje u pogon  | Tanja Bertalanić - 3h |
 | Dnevnik sastajanja | Luka Bulić - 3h |
 | Zaključak i budući rad  | |
@@ -239,6 +239,19 @@ Tijekom drugog ciklusa rada na projektu, bila sam odgovorna za daljni razvoj fro
 
 ## Marko Vujnović
 
+### UML Dijagrami
+
+Tijekom drugog ciklusa bio sam odgovoran za izradu svih UML dijagrama potrebnih za detaljan prikaz strukture i ponašanja sustava. Ova aktivnost uključivala je izradu dijagrama razreda, stanja, aktivnosti, komponenti i razmještaja. Svaki od dijagrama izrađen je ručno koristeći program Astah, koji omogućuje modeliranje i jednostavno upravljanje složenim sustavima.
+
+Dijagrame razreda sam trebao generirati iz Java koda koji se koristi za modele na backendu.
+
+Dijagrami stanja korišteni su za prikaz ponašanja vidljivosti artikla unutar ormara i kako se tijekom nekih aktivnosti vidljivost mijenja.
+
+Dijagrami aktivnosti prikazivali su tijek rada i procese unutar sustava i uvjetne odluke. Na ovaj način osigurana je jasna vizualizacija sekvenci koraka potrebnih za realizaciju osnovnih funkcionalnosti aplikacije.
+
+Dijagrami komponenti pružili su detaljan uvid u modularnu podjelu sustava, prikazujući kako su različiti dijelovi sustava organizirani i međusobno povezani.
+
+S druge strane, dijagrami razmještaja omogućili su prikaz fizičke arhitekture sustava, uključujući protokole i uređaje na kojima se komponente sustava izvršavaju.
 
 # Dijagram pregleda promjena 
 
