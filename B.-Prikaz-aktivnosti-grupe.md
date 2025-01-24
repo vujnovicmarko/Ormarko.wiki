@@ -78,19 +78,19 @@
 |--------|---------|
 | Upravljanje projektom | Tanja Bertalanić - 10h |
 | Opis projektnog zadatka | Marko Vujnović - 1h |
-| Funkcionalni zahtjevi | Tanja Bertalanić - 1h, Lovro Đuranec - 4h, Marko Vujnović - 1h |
+| Funkcionalni zahtjevi | Tanja Bertalanić - 1h, Lovro Đuranec - 1h, Marko Vujnović - 1h |
 | Opis pojedinih obrazaca | Marko Vujnović - 12h |
 | Dijagram obrazaca | Marko Vujnović - 12h |
 | Sekvencijski dijagrami | Marko Vujnović - 10h |
 | Opis ostalih zahtjeva | Marko Vujnović - 1h |
-| Arhitektura i dizajn sustava | Andrija Andročec - 20h, Lana Benički - 42h , Tanja Bertalanić - 40h, Iva Zubčić - 35h, Lovro Đuranec - 15h |
+| Arhitektura i dizajn sustava | Andrija Andročec - 20h, Lana Benički - 42h , Tanja Bertalanić - 40h, Iva Zubčić - 35h, Lovro Đuranec - 40h |
 | Baza podataka | Luka Bulić - 18h |
 | Dijagram razreda | Marko Vujnović - 5h |
 | Dijagram stanja | Marko Vujnović - 5h |
 | Dijagram aktivnosti | Marko Vujnović - 3h |
 | Dijagram komponenti | Marko Vujnović - 2h |
 | Korištene tehnologije i alati | Andrija Andročec - 5h, Lana Benički - 5h, Lovro Đuranec - 1h, Tanja Bertalanić - 3h|
-| Ispitivanje programskog rješenja | Luka Bulić - 2h (BP), Andrija Andročec - 3h, Lana Benički - 9h, Tanja Bertalanić - 4h, Lovro Đuranec - 5h; Luka Bulić - 16h (ispitivanje komponenti i sustava), Iva Zubčić - 4h |
+| Ispitivanje programskog rješenja | Luka Bulić - 2h (BP), Andrija Andročec - 3h, Lana Benički - 9h, Tanja Bertalanić - 4h, Lovro Đuranec - 8h; Luka Bulić - 16h (ispitivanje komponenti i sustava), Iva Zubčić - 4h |
 | Dijagram razmještaja | Marko Vujnović - 2h |
 | Upute za puštanje u pogon  | Tanja Bertalanić - 3h |
 | Dnevnik sastajanja | Luka Bulić - 3h |
