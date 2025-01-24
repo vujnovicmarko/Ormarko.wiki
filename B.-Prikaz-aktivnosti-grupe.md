@@ -243,6 +243,11 @@ Tijekom drugog ciklusa rada na projektu, bila sam odgovorna za daljni razvoj fro
 
 ## Lovro Đuranec
 
+### Geolokacija i pretraživanje
+Implementirao sam sustav dohvaćanja i spremanja korisničke lokacije preko preglednika i Google Geolocation API-ja. Funkcionalnost omogućuje dovoljno precizno praćenje trenutačne lokacije registriranih i neregistriranih korisnika, koja se koristi za filtriranje rezultata pretraživanja prema geografskoj blizini.
+
+### Integracija vremenske prognoze i Predlaganje odjevnih kombinacija
+Uz geolokaciju, integrirao sam API za dohvaćanje vremenske prognoze na temelju lokacije korisnika. Podaci o vremenskim uvjetima (kiša, snijeg, temperatura) koriste se za funkcionalnost prijedloga odjevnih kombinacija. Na temelju tih podataka i dostupnih artikala korisniku, sustav predlaže primjer odjevne kombinacije za trenutačne vremenske uvjete.
 
 ## Marko Vujnović
 
