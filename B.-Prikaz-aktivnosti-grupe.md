@@ -281,8 +281,6 @@ S druge strane, dijagrami razmještaja omogućili su prikaz fizičke arhitekture
 
 ![Izubcic's Commits](https://github.com/user-attachments/assets/e03a35c1-c061-4219-8c46-23e75793024c)
 
-![deckopik7's Commits](https://github.com/user-attachments/assets/22e62f29-1286-490d-9db2-bbb7932c1303)
-
 # Kjučni izazovi i rješenja
 
 * Ključni izazovi ovog projekta svodili su se na upoznavanje s novim tehnologijama i alatima te učinkovitom uspostavom komunikacije. S obzirom na više različitih aspekata projekta, od kojih je svaki zahtijevao primjenu 1-2 tehnologije, bilo je potrebno uložiti puno vremena u savladavanje njihove uporabe. Tu ubrajamo izradu programskog rješenja (Spring Boot, React, pgAdmin), ispitivanje (JUnit, Selenium) te vođenje projekta (Git, UML). Također, tim od sedam članova zahtijevao je visoku razinu koordinacije i učestalu komunikaciju.
