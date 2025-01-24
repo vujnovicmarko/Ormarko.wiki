@@ -12,3 +12,5 @@ _**Kontinuirano osvježavanje**_
 11. [React Website Tutorial - Beginner React JS Project Fully Responsive](https://www.youtube.com/watch?v=I2UBjN5ER4s&t=3685s)
 12. [Building web applications in Java with Spring Boot 3 – Youtube Tutorial](https://www.youtube.com/watch?v=31KTdfRH6nY)
 13. [Selenium testing](https://www.selenium.dev/selenium-ide/)
+14. [JUnit](https://junit.org/junit5/)
+15. [Heroku](https://devcenter.heroku.com/articles/getting-started-with-java)
