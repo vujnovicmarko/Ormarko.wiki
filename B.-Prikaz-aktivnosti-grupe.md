@@ -203,7 +203,7 @@ U ovom ciklusu nastavio sam biti zadužen za vođenje baze podataka, ali je u ov
 
 ### Dokumentacija
 
-Što se tiče dokumentacije, bio sam zadužen za kompletno dokumentiranje ispitivanja na razini komponenti i ispitivanja na razini sustava, koje sam prikazao u tabličnom obliku. Za testiranje komponenti jasno je navedena ispitivana klasa i metoda, ulaz, očekivani izlaz, stvarni izlaz i uspjeh testa, a za testiranje sustava navedeni su funkcionalni zahtjev, opis testa, ulaz, očekivani izlaz, stvarni izlaz i uspjeh testa. Kao i u 1. ciklusu, bio sam zadužemn za vođenje dnevnika aktivnosti grupe u vidu evidentiranja sastanaka i tjednog plana rada. Konačno, moje je zaduženje bilo napisati zaključak projekta.
+Što se tiče dokumentacije, bio sam zadužen za kompletno dokumentiranje ispitivanja na razini komponenti i ispitivanja na razini sustava, koje sam prikazao u tabličnom obliku. Za testiranje komponenti jasno je navedena ispitivana klasa i metoda, ulaz, očekivani izlaz, stvarni izlaz i uspjeh testa, a za testiranje sustava navedeni su funkcionalni zahtjev, opis testa, ulaz, očekivani izlaz, stvarni izlaz i uspjeh testa. Kao i u 1. ciklusu, bio sam zadužemn za vođenje dnevnika aktivnosti grupe u vidu evidentiranja sastanaka i tjednog plana rada. Od ostalih dijelova dokumentacije, moje je zaduženje bilo napisati zaključak projekta, ključne izazove i rješenja, te prikazati dijagrame promjena.
 
 
 ## Andrija Andročec
