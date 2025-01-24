@@ -285,8 +285,8 @@ S druge strane, dijagrami razmještaja omogućili su prikaz fizičke arhitekture
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+* Ključni izazovi ovog projekta svodili su se na upoznavanje s novim tehnologijama i alatima te učinkovitom uspostavom komunikacije. S obzirom na više različitih aspekata projekta, od kojih je svaki zahtijevao primjenu 1-2 tehnologije, bilo je potrebno uložiti puno vremena u savladavanje njihove uporabe. Tu ubrajamo izradu programskog rješenja (Spring Boot, React, pgAdmin), ispitivanje (JUnit, Selenium) te vođenje projekta (Git, UML). Također, tim od sedam članova zahtijevao je visoku razinu koordinacije i učestalu komunikaciju.
+
+* Problem savladavanja novih tehnologija riješen je učinkovitom podjelom posla među članovima. Na taj način je svatko imao dio opterećenja, čime se uštedilo cijelokupno vrijeme. Za učinkovitu komunikaciju uspostavili smo Discord server sa specijaliziranim kanalima za pojedine aspekte projekta (general, frontend, backend i dokumentacija). Također, tjedni sastanci koji su pružali feedback od strane nastavnika i priliku za sastajanje uživo bili su od pomoći.
 
 
