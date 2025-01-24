@@ -267,10 +267,21 @@ S druge strane, dijagrami razmještaja omogućili su prikaz fizičke arhitekture
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![Commits over time](https://github.com/user-attachments/assets/ab2ce5d4-dc5b-4c9c-aee9-6f2ecbf2be87)
+
+![tbertalanic's Commits](https://github.com/user-attachments/assets/a41743e8-407e-4da3-bed8-62bee59c8ec6)
+
+![benickilana's Commits](https://github.com/user-attachments/assets/87531fce-d952-4b41-824d-1fa57b2aeb76)
+
+![AAndrocec's Commits](https://github.com/user-attachments/assets/a8f6f892-195b-4176-94dc-ca3881f30b59)
+
+![lbulic-FER's Commits](https://github.com/user-attachments/assets/98c69abf-b358-4cc3-9f12-6b62ef08e5e2)
+
+![vujnovicmarko's Commits](https://github.com/user-attachments/assets/284c3b30-61da-4981-9678-766a5d6eb89d)
+
+![Izubcic's Commits](https://github.com/user-attachments/assets/e03a35c1-c061-4219-8c46-23e75793024c)
+
+![deckopik7's Commits](https://github.com/user-attachments/assets/22e62f29-1286-490d-9db2-bbb7932c1303)
 
 # Kjučni izazovi i rješenja
 
