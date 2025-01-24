@@ -214,7 +214,14 @@ Moje glavno zaduženje u drugom ciklusu predaje bila je implementacija funkciona
 U suradnji s kolegama s klijentske strane radio sam na povezivanju klijentske i poslužiteljske strane, iz perspektive poslužitelja. 
 
 ## Lana Benički 
+### Implementacija funkcionalnosti za oglašivače s poslužiteljske strane
+U drugom ciklusu projekta bila sam zadužena za implementaciju funkcionalnosti vezanih za oglašivače na backendu. Kreirala sam modele, servise i repozitorije za upravljanje oglašivačima te prilagodila sustav za autentikaciju kako bi podržavao prijavu i registraciju oglašivača. Implementirala sam validaciju podataka pri registraciji kako bi se spriječilo korištenje postojećih e-mail adresa i korisničkih imena, uz prikaz odgovarajućih upozorenja. Dalje sam radila na funkcionalnostima za dodavanje, prikaz i brisanje artikala koje oglašivači mogu upravljati na svojim profilima. Omogućila sam prikaz svih oglašivača i njihovih artikala registriranim i neregistriranim korisnicima. Na kraju sam implementirala mogućnost dodavanja i prikaza slika logo-a oglašivača te slika artikala.
 
+### Povezivanje frontenda i backenda
+U suradnji s Ivom Zubčić povezala sam frontend i backend za sve funkcionalnosti vezane za oglašivače.
+
+### Frontend
+Unijela sam manje stilističke promjene na frontendu, poput dodavanja gumba za navigaciju kroz aplikaciju i dijelova obrazaca za upload slika.
 
 ## Tanja Bertalanić
 ### Deployment  
