@@ -231,6 +231,8 @@ Opisala neke od korištenih tehnologija te napisala upute za puštanje aplikacij
 
 ## Iva Zubčić
 
+Tijekom drugog ciklusa moj zadatak je bio razvoj frontenda. Razvila sam frontend za profil oglašivača, njegovu prijavu i registraciju te njegov ormar. Doradila sam headere za registraciju i prijavu, Također sam dodala listu oglašivača i njihove profile na samoj listi. Izgled svih stranica uredila sam CSS-om.
+
 
 ## Lovro Đuranec
 
